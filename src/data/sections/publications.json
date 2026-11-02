@@ -39,6 +39,22 @@
       "bibtex": "@article{tian2026pathways,\n  title={Growing and Transferring Pathways for LLM Reinforcement Learning},\n  author={Tian, Haolin and Li, Yikang and Wang, Tonghan},\n  journal={arXiv preprint arXiv:2610.16489},\n  year={2026}\n}"
     },
     {
+      "title": "ACCT: Asymmetric Cross-LLM Context Transfer",
+      "authors": "Yuzhe Liu, Haolin Tian, Tonghan Wang",
+      "year": 2026,
+      "topics": ["foundation-models", "recent-highlights"],
+      "type": "preprint",
+      "venueShort": "arXiv",
+      "venueFull": "arXiv preprint",
+      "venueColor": "#6b7280",
+      "awards": [],
+      "links": [
+            { "text": "PDF", "href": "https://arxiv.org/abs/2610.42116" }
+          ],
+      "abstract": "",
+      "bibtex": "@article{liu2026asymmetric,\n  title={ACCT: Asymmetric Cross-LLM Context Transfer},\n  author={Liu, Yuzhe and Tian, Haolin and Wang, Tonghan},\n  journal={arXiv preprint arXiv:2610.42116},\n  year={2026}\n}"
+    },
+    {
       "title": "A Mechanistic Study of Language Model Introspection",
       "authors": "Jiahong Zou, Xiangkun Sun, Lingkai Kong, Tonghan Wang",
       "year": 2026,
