@@ -7,6 +7,22 @@
   ],
   "papers": [
     {
+      "title": "Loop Behind: Rethinking Where Extra Loops Pay Off in Looped Language Models",
+      "authors": "Xijie Gong, Tonghan Wang",
+      "year": 2026,
+      "topics": ["foundation-models", "recent-highlights"],
+      "type": "preprint",
+      "venueShort": "Preprint",
+      "venueFull": "Preprint",
+      "venueColor": "#6b7280",
+      "awards": [],
+      "links": [
+            { "text": "PDF", "href": "https://xijiegong.com/loopbehind.pdf" }
+          ],
+      "abstract": "",
+      "bibtex": "@misc{gong2026loopbehind,\n  title={Loop Behind: Rethinking Where Extra Loops Pay Off in Looped Language Models},\n  author={Gong, Xijie and Wang, Tonghan},\n  year={2026},\n  url={https://xijiegong.com/loopbehind.pdf}\n}"
+    },
+    {
       "title": "LLM Active Alignment: A Nash Equilibrium Perspective",
       "authors": "Tonghan Wang*, Yuqi Pan*, Xinyi Yang*, Yanchen Jiang, Milind Tambe, David C. Parkes",
       "year": 2026,
@@ -169,18 +185,18 @@
     {
       "title": "Evaluating and Pricing Advertisements in AI-Generated Responses",
       "authors": "John L. Turner-Smith, Zimeng Huang, Yuhan Fu, Yihang Zhang, Tonghan Wang",
-      "year": 2026,
-      "topics": ["game-theory-economics"],
-      "type": "preprint",
-      "venueShort": "arXiv",
-      "venueFull": "arXiv preprint",
-      "venueColor": "#6b7280",
+      "year": 2027,
+      "topics": ["game-theory-economics", "recent-highlights"],
+      "type": "conference",
+      "venueShort": "AAAI",
+      "venueFull": "AAAI Conference on Artificial Intelligence (AAAI)",
+      "venueColor": "#ea580c",
       "awards": [],
       "links": [
             { "text": "PDF", "href": "https://arxiv.org/abs/2607.27686" }
           ],
       "abstract": "",
-      "bibtex": "@article{turnersmith2026evaluating,\n  title={Evaluating and Pricing Advertisements in AI-Generated Responses},\n  author={Turner-Smith, John L. and Huang, Zimeng and Fu, Yuhan and Zhang, Yihang and Wang, Tonghan},\n  journal={arXiv preprint arXiv:2607.27686},\n  year={2026}\n}"
+      "bibtex": "@inproceedings{turnersmith2027evaluating,\n  title={Evaluating and Pricing Advertisements in AI-Generated Responses},\n  author={Turner-Smith, John L. and Huang, Zimeng and Fu, Yuhan and Zhang, Yihang and Wang, Tonghan},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},\n  year={2027}\n}"
     },
     {
       "title": "PILA: Plug-and-Play Insertion for LLM-native Advertising",
