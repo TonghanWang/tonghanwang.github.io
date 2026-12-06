@@ -536,12 +536,14 @@
 
 /* ─── Hero section ─────────────────────────────────────────────────────────── */
 .hero-glass-panel {
-    background: var(--site-surface);
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-    border: 1px solid var(--site-border);
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(18px) saturate(145%);
+    -webkit-backdrop-filter: blur(18px) saturate(145%);
+    border: 1px solid rgba(255, 255, 255, 0.82);
     border-radius: var(--site-radius-lg);
-    box-shadow: var(--site-shadow-sm);
+    box-shadow:
+        0 18px 48px rgba(15, 23, 42, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.7);
     padding: 28px 30px 30px;
     margin-bottom: 0;
 
@@ -925,33 +927,46 @@
 
 /* ─── Hero layout ────────────────────────────────────────────────────────────── */
 .mil-side-banner.mil-center {
-    flex-direction: row !important;
-    align-items: flex-start !important;
-    justify-content: flex-start !important;
+    display: block;
     position: relative;
     height: auto !important;
     min-height: auto;
     padding: 72px 0 68px;
-    gap: clamp(36px, 5vw, 72px);
 
     .mil-banner-title {
-        flex: 1;
-        min-width: 0;
-        position: relative;
-        z-index: 1;
+        display: contents;
     }
 
     @media screen and (max-width: 900px) {
-        flex-direction: column !important;
-        align-items: flex-start !important;
-        gap: 28px;
         padding: 48px 0 54px;
 
-        .mil-banner-title { width: 100%; }
+        .hero-name-row {
+            display: flex;
+            align-items: center;
+            min-height: 150px;
+            margin-bottom: 24px;
+            padding-right: 170px;
+        }
     }
 
     @media screen and (max-width: 600px) {
         padding: 36px 0 44px;
+
+        .hero-name-row {
+            min-height: 68px;
+            margin-bottom: 20px;
+            padding-right: 80px;
+        }
+
+        .hero-name {
+            font-size: clamp(25px, 7.6vw, 36px);
+        }
+
+        .name-info-btn {
+            width: 18px;
+            height: 18px;
+            margin-left: 4px;
+        }
     }
 }
 
@@ -960,6 +975,11 @@
     color: var(--site-ink);
     line-height: 1.04;
     letter-spacing: -0.04em;
+}
+
+.hero-glass-panel {
+    display: flow-root;
+    min-width: 0;
 }
 
 .hero-name {
@@ -992,6 +1012,7 @@
 }
 
 .hero-research {
+    clear: both;
     margin-top: 0;
     padding: 18px 20px;
     background: var(--site-surface-alt);
@@ -1028,35 +1049,38 @@
 /* ─── Hero photo ─────────────────────────────────────────────────────────────── */
 .hero-photo-wrap {
     position: relative !important;
-    flex-shrink: 0;
     z-index: 1;
-    width: clamp(230px, 21vw, 286px);
-    aspect-ratio: 4 / 5;
-    margin: 72px 0 0;
+    margin: 0;
     padding: 0;
+}
 
-    &::before {
-        content: '';
-        position: absolute;
-        inset: 12px -12px -12px 12px;
-        background: var(--site-accent-soft);
-        border: 1px solid #dbeafe;
-        border-radius: var(--site-radius-lg);
-        z-index: -1;
-        pointer-events: none;
-    }
+.hero-photo-wrap--wide {
+    float: right;
+    width: clamp(190px, 16vw, 220px);
+    aspect-ratio: 4 / 5;
+    margin: 0 0 18px clamp(24px, 3vw, 36px);
+    shape-outside: inset(0 round var(--site-radius-lg));
 
     @media screen and (max-width: 900px) {
-        order: -1;
-        width: 150px;
-        aspect-ratio: 1;
-        margin: 0;
+        display: none;
+    }
+}
 
-        &::before { inset: 8px -8px -8px 8px; }
+.hero-photo-wrap--compact {
+    display: none;
+
+    @media screen and (max-width: 900px) {
+        display: block;
+        position: absolute !important;
+        top: 48px;
+        right: 0;
+        width: clamp(108px, 18vw, 150px);
+        aspect-ratio: 1;
     }
 
     @media screen and (max-width: 600px) {
-        width: 126px;
+        top: 36px;
+        width: 68px;
     }
 }
 
@@ -1071,16 +1095,10 @@
     border-radius: var(--site-radius-lg);
     box-shadow: var(--site-shadow-md);
     display: block;
-}
 
-.hero-photo-accent {
-    position: absolute;
-    right: -5px;
-    bottom: 18px;
-    width: 4px;
-    height: 54px;
-    border-radius: 999px;
-    background: var(--site-accent);
+    @media screen and (max-width: 900px) {
+        border-radius: 50%;
+    }
 }
 
 /* ─── Alternating section backgrounds ─────────────────────────────────────── */

@@ -115,13 +115,13 @@ const HeroOne = () => {
     return (
         <>
             {/* banner */}
-            <section className="mil-side-banner mil-center">
+            <section className="mil-side-banner mil-center mil-up">
 
                 {/* ── Main text column ───────────────────────────────────── */}
                 <div className="mil-banner-title left-align">
 
                     {/* Name */}
-                    <h1 className="mil-up hero-name-row">
+                    <h1 className="hero-name-row">
                         <span className="hero-name" style={lang === 'zh' ? { fontFamily: "'KaiTi', 'STKaiti', '楷体', serif" } : {}}>{title}</span>
                         <button
                             type="button"
@@ -149,8 +149,28 @@ const HeroOne = () => {
                         document.body
                     )}
 
+                    {/* Compact responsive portrait; hidden from assistive
+                        technology because the wide portrait carries the alt. */}
+                    <figure className="hero-photo-wrap hero-photo-wrap--compact" aria-hidden="true">
+                        <img
+                            src="/img/person/avatar5.jpg"
+                            alt=""
+                            className="hero-photo"
+                        />
+                    </figure>
+
                     {/* Glassmorphism card wrapping bio + interests */}
-                    <div className="mil-up hero-glass-panel">
+                    <div className="hero-glass-panel">
+
+                        {/* Portrait floats with the intro on wide screens and
+                            anchors beside the name on narrow screens. */}
+                        <figure className="hero-photo-wrap hero-photo-wrap--wide">
+                            <img
+                                src="/img/person/avatar5.jpg"
+                                alt="Tonghan Wang"
+                                className="hero-photo"
+                            />
+                        </figure>
 
                         {/* Short intro */}
                         <p className="mil-wide mil-dark hero-role">
@@ -197,16 +217,6 @@ const HeroOne = () => {
                     </div>
 
                 </div>
-
-                {/* ── Photo square ────────────────────────────────────────── */}
-                <figure className="hero-photo-wrap">
-                    <img
-                        src="/img/person/avatar5.jpg"
-                        alt="Tonghan Wang"
-                        className="hero-photo"
-                    />
-                    <span className="hero-photo-accent" aria-hidden="true" />
-                </figure>
 
             </section>
             {/* banner end */}
