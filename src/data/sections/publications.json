@@ -169,18 +169,18 @@
     {
       "title": "Loyal Agents: Training LLM Agents to Protect Principal Interests Under Strategic Information Asymmetry",
       "authors": "Zimeng Huang, Shilei Chen, Jiatong Zhao, Wenxin Xu, Tonghan Wang",
-      "year": 2026,
+      "year": 2027,
       "topics": ["agents", "game-theory-economics", "recent-highlights"],
-      "type": "preprint",
-      "venueShort": "arXiv",
-      "venueFull": "arXiv preprint",
-      "venueColor": "#6b7280",
+      "type": "conference",
+      "venueShort": "ICLR",
+      "venueFull": "International Conference on Learning Representations (ICLR)",
+      "venueColor": "#2563eb",
       "awards": [],
       "links": [
             { "text": "PDF", "href": "https://arxiv.org/abs/2609.34714" }
           ],
       "abstract": "",
-      "bibtex": "@article{huang2026loyal,\n  title={Loyal Agents: Training LLM Agents to Protect Principal Interests Under Strategic Information Asymmetry},\n  author={Huang, Zimeng and Chen, Shilei and Zhao, Jiatong and Xu, Wenxin and Wang, Tonghan},\n  journal={arXiv preprint arXiv:2609.34714},\n  year={2026}\n}"
+      "bibtex": "@inproceedings{huang2027loyal,\n  title={Loyal Agents: Training LLM Agents to Protect Principal Interests Under Strategic Information Asymmetry},\n  author={Huang, Zimeng and Chen, Shilei and Zhao, Jiatong and Xu, Wenxin and Wang, Tonghan},\n  booktitle={International Conference on Learning Representations},\n  year={2027}\n}"
     },
     {
       "title": "Evaluating and Pricing Advertisements in AI-Generated Responses",
